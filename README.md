@@ -2,8 +2,8 @@
 
 A small model car that controls its own speed based on the distance to an obstacle or a vehicle ahead. It demonstrates the basic idea behind Adaptive Cruise Control (ACC) in modern cars, built on an STM32F446RE microcontroller.
 
-![Car front view](images/car_front.jpg)
-![Car top view](images/car_top.jpg)
+![Car front view](image/car_front.jpg)
+![Car side view](image/Car_sideview.jpg)
 
 ## How It Works
 1. An HC-SR04 ultrasonic sensor at the front sends a pulse and returns an echo.
